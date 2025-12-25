@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Add City</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        .container {
+            width: 400px;
+            margin: 80px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #1d4ed8;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Add City</h2>
+
+    <form action="AddCityServlet" method="post">
+        <label>City Name</label>
+        <input type="text" name="cityName" placeholder="Enter city name" required>
+
+        <input type="submit" value="Add City">
+    </form>
+
+    <a href="adminDashboard.html">⬅ Back to Dashboard</a>
+</div>
+
+    <script>
+        
+         const params = new URLSearchParams(window.location.search);
+    if (params.get("success") === "1") {
+        alert("Successfully added");
+    }
+    
+  history.pushState(null, null, location.href);
+  window.onpopstate = function () {
+      location.href = "adminDashboard.html"; // Back pe home open ho
+  };
+</script>
+</body>
+</html>

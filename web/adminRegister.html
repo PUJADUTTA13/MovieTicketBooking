@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Ticket Booking | Register</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4') no-repeat center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      background-color: rgba(255, 255, 255, 0.95);
+      width: 360px;
+      padding: 25px 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #e63946;
+    }
+
+    .input-group {
+      margin-bottom: 10px;
+      text-align: left;
+    }
+
+    label {
+      font-size: 13px;
+      color: #333;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 9px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+
+    input:focus, select:focus {
+      border-color: #e63946;
+      outline: none;
+    }
+
+    .btn {
+      width: 65%;
+      padding: 10px;
+      background-color: #e63946;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      font-size: 15px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background-color: #b5172f;
+    }
+
+    p {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #222;
+    }
+
+    a {
+      color: #e63946;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Create Account</h2>
+
+    <form action="adminRegister" method="post">
+
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" name="fullname" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Create password" required>
+      </div>
+
+      <div class="input-group">
+        <label>Confirm Password</label>
+        <input type="password" name="confirm" placeholder="Re-enter password" required>
+      </div>
+
+      <button type="submit" class="btn">Register</button>
+    </form>
+
+    <p>
+      Already registered?
+      <a href="adminLogin.html">Login Here</a>
+    </p>
+
+  </div>
+
+    
+    <script>
+  history.pushState(null, null, location.href);
+  window.onpopstate = function () {
+      location.href = "index1.html"; 
+  };
+</script>
+
+</body>
+</html>
